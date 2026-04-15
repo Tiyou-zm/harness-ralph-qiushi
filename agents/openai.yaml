@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Ralph Qiushi"
+  short_description: "Turn agent projects into bounded, verified, truth-seeking delivery loops."
+  default_prompt: "Use $harness-ralph-qiushi to run this project as a bounded, validated delivery loop with clear phases, repo artifacts, and self-correction."
